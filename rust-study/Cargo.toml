@@ -1,0 +1,6 @@
+[workspace]
+
+members = [
+    "api", "macro-example", "my_macro",
+    "study",
+]
